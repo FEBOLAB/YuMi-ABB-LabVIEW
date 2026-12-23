@@ -38,3 +38,7 @@
 !/SubVIs/YuMi Vision Display 22.vi
 !/SubVIs/YuMi Vision Marks 22.vi
 !/SubVIs/YuMi Vision Mesh 20.vi
+!/screenshots/
+/screenshots/*
+!/screenshots/workcell.png
+!/screenshots/pair-check.png
