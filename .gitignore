@@ -1,38 +1,40 @@
-# Only the reviewed YuMi 24 source files and documentation belong here.
+# Keep the source list explicit. Local robot models and LabVIEW autosaves stay out.
 /*
 !/.gitattributes
 !/.gitignore
 !/README.md
 !/ROBOT-ASSETS.md
-!/LCC-05-ABB YuMi_24.vi
-!/M to mm (SubVI).vi
-!/YuMi Background Color 18.vi
-!/YuMi Camera Events 21.vi
-!/YuMi Camera Fit 20.vi
-!/YuMi Camera View 18.vi
-!/YuMi Cap Group 18.vi
-!/YuMi Cap Inset 21.vi
-!/YuMi Cap Motion 23.vi
-!/YuMi Cap View 23.vi
-!/YuMi Finger Travel 23.vi
-!/YuMi Frame Complete 18.vi
-!/YuMi Grip Transform.vi
-!/YuMi Gripper Vision 22.vi
+!/YuMi_24.vi
 !/YuMi Lab Tools 23.wrl
-!/YuMi Link Pose 21.vi
-!/YuMi Locate Target 22.vi
-!/YuMi Orbit View 23.vi
-!/YuMi Pair Check 22.vi
-!/YuMi Palm Optics 22.vi
-!/YuMi Pipette Pose 23.vi
-!/YuMi Pipette Scene 23.vi
-!/YuMi Pipette State 23.vi
-!/YuMi Ring Scene 18.vi
-!/YuMi Scan State 22.vi
-!/YuMi Scene Model 23.vi
-!/YuMi Scene Setup 21.vi
-!/YuMi Scene Tree 19.vi
-!/YuMi Table Marks 21.vi
-!/YuMi Vision Display 22.vi
-!/YuMi Vision Marks 22.vi
-!/YuMi Vision Mesh 20.vi
+!/SubVIs/
+/SubVIs/*
+!/SubVIs/M to mm (SubVI).vi
+!/SubVIs/YuMi Background Color 18.vi
+!/SubVIs/YuMi Camera Events 21.vi
+!/SubVIs/YuMi Camera Fit 20.vi
+!/SubVIs/YuMi Camera View 18.vi
+!/SubVIs/YuMi Cap Group 18.vi
+!/SubVIs/YuMi Cap Inset 21.vi
+!/SubVIs/YuMi Cap Motion 23.vi
+!/SubVIs/YuMi Cap View 23.vi
+!/SubVIs/YuMi Finger Travel 23.vi
+!/SubVIs/YuMi Frame Complete 18.vi
+!/SubVIs/YuMi Grip Transform.vi
+!/SubVIs/YuMi Gripper Vision 22.vi
+!/SubVIs/YuMi Link Pose 21.vi
+!/SubVIs/YuMi Locate Target 22.vi
+!/SubVIs/YuMi Orbit View 23.vi
+!/SubVIs/YuMi Pair Check 22.vi
+!/SubVIs/YuMi Palm Optics 22.vi
+!/SubVIs/YuMi Pipette Pose 23.vi
+!/SubVIs/YuMi Pipette Scene 23.vi
+!/SubVIs/YuMi Pipette State 23.vi
+!/SubVIs/YuMi Ring Scene 18.vi
+!/SubVIs/YuMi Scan State 22.vi
+!/SubVIs/YuMi Scene Model 23.vi
+!/SubVIs/YuMi Scene Setup 21.vi
+!/SubVIs/YuMi Scene Tree 19.vi
+!/SubVIs/YuMi Table Marks 21.vi
+!/SubVIs/YuMi Vision Display 22.vi
+!/SubVIs/YuMi Vision Marks 22.vi
+!/SubVIs/YuMi Vision Mesh 20.vi

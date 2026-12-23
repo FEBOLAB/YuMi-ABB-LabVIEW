@@ -4,7 +4,7 @@ This guide lists the assets needed to reproduce the 3D scene. The source folder 
 
 ## If you have authorized matching exports
 
-1. Create `YUMI Robot WRL` in the same directory as `LCC-05-ABB YuMi_24.vi`.
+1. Create `YUMI Robot WRL` in the same directory as `YuMi_24.vi`.
 2. Put the 18 VRML 2.0 files **directly in that subfolder**. Preserve the names and spaces. Keep `YuMi Lab Tools 23.wrl` one level above them.
 3. Compare the file sizes and SHA-256 digests below. A match identifies an exact copy of the reference export. It does not establish permission to share the file. A new export may have a different digest and needs a separate visual check.
 4. Follow the [startup instructions](README.md#open-and-play). Check the base, both arms and the alignment of the two jaws in each gripper. Pause at the first marked pair and check both palm views. A missing part, shifted joint or clipped target indicates that the export needs attention.
