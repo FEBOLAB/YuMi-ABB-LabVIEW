@@ -6,6 +6,8 @@ Follow ABB YuMi through four stations and 16 tube and cap pairs. Two palm camera
 
 [![Eight seconds of the offline ABB YuMi dual-arm simulation in LabVIEW](screenshots/demo.gif)](screenshots/demo.gif)
 
+[Watch the ABB YuMi YouTube Short](https://youtube.com/shorts/rr3j0_UHaVc?feature=share)
+
 **One entry point** · [`YuMi_24.vi`](YuMi_24.vi) · LabVIEW 2026, Windows 64-bit
 
 The workbench is included. Add [18 matching WRL files](ROBOT-ASSETS.md) locally to run the scene.
