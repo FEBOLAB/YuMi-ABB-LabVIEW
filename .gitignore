@@ -1,0 +1,38 @@
+# Only the reviewed YuMi 24 source files and documentation belong here.
+/*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/ROBOT-ASSETS.md
+!/LCC-05-ABB YuMi_24.vi
+!/M to mm (SubVI).vi
+!/YuMi Background Color 18.vi
+!/YuMi Camera Events 21.vi
+!/YuMi Camera Fit 20.vi
+!/YuMi Camera View 18.vi
+!/YuMi Cap Group 18.vi
+!/YuMi Cap Inset 21.vi
+!/YuMi Cap Motion 23.vi
+!/YuMi Cap View 23.vi
+!/YuMi Finger Travel 23.vi
+!/YuMi Frame Complete 18.vi
+!/YuMi Grip Transform.vi
+!/YuMi Gripper Vision 22.vi
+!/YuMi Lab Tools 23.wrl
+!/YuMi Link Pose 21.vi
+!/YuMi Locate Target 22.vi
+!/YuMi Orbit View 23.vi
+!/YuMi Pair Check 22.vi
+!/YuMi Palm Optics 22.vi
+!/YuMi Pipette Pose 23.vi
+!/YuMi Pipette Scene 23.vi
+!/YuMi Pipette State 23.vi
+!/YuMi Ring Scene 18.vi
+!/YuMi Scan State 22.vi
+!/YuMi Scene Model 23.vi
+!/YuMi Scene Setup 21.vi
+!/YuMi Scene Tree 19.vi
+!/YuMi Table Marks 21.vi
+!/YuMi Vision Display 22.vi
+!/YuMi Vision Marks 22.vi
+!/YuMi Vision Mesh 20.vi

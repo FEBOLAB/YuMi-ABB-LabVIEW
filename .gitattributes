@@ -1,0 +1,6 @@
+# Preserve LabVIEW and VRML bytes across Windows and other checkouts.
+*.vi binary
+*.wrl -text
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
